@@ -1,0 +1,80 @@
+/*
+    Le sélecteur "." permet de cibler une classe en CSS.
+    Ici, .card cible tous les éléments HTML ayant class="card".
+
+    Cette classe représente une "carte" visuelle.
+    Elle peut servir pour afficher :
+    - un profil
+    - un produit
+    - une statistique
+    - un article
+    - une information importante
+*/
+.card {
+
+    /*
+        L'attribut color définit la couleur du texte.
+
+        #222222 correspond à un gris très foncé.
+        On utilise souvent ce type de couleur
+        car il est plus agréable visuellement qu'un noir pur.
+    */
+    color: #222222;
+
+    /*
+        L'attribut background définit la couleur de fond.
+
+        lightgray = gris clair.
+    */
+    background: lightgray;
+
+    /*
+        width permet de définir la largeur de l'élément.
+
+        Ici la carte fera toujours 300 pixels de large.
+    */
+    width: 300px;
+
+    /*
+        margin-top ajoute une marge extérieure en haut.
+
+        Cela permet d'éloigner la carte du haut de la page.
+    */
+    margin-top: 50px;
+
+    /*
+        margin-left et margin-right avec la valeur auto
+        permettent de centrer horizontalement un bloc.
+
+        IMPORTANT :
+        cela fonctionne seulement si une largeur est définie.
+    */
+    margin-left: auto;
+    margin-right: auto;
+
+    /*
+        padding ajoute un espace intérieur.
+
+        Cela crée un espace entre :
+        - le contenu (texte, image, etc.)
+        - et les bordures de la carte.
+
+        Sans padding, le contenu serait collé aux bords.
+    */
+    padding: 20px;
+
+    /*
+        Les propriétés ci-dessous permettent de définir
+        le padding individuellement sur chaque côté.
+
+        MAIS ici elles sont inutiles car :
+        padding: 20px;
+        applique déjà 20px partout.
+
+        Donc ces lignes écrasent simplement la même valeur.
+    */
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
